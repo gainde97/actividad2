@@ -1,0 +1,6 @@
+services:
+servidor_examen:
+build:
+container_name: servidor_examen
+ports:
+- "8080:80"
